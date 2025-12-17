@@ -164,3 +164,60 @@ body.no-scroll { overflow: hidden; }
 /* support standalone .firefly items */
 .firefly { position:absolute; width:6px; height:6px; border-radius:50%; background:#b59a3a; box-shadow:0 0 10px rgba(181,154,58,.6), 0 0 22px rgba(181,154,58,.35); opacity:.8; animation: twinkle 3s ease-in-out infinite; }
 @keyframes twinkle { 0%,100%{opacity:.3} 50%{opacity:1} }
+
+/* Social buttons */
+.social-btn { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; background: var(--bs-primary); color: var(--bs-text-light); text-decoration: none; transition: transform .2s ease, background .2s ease; }
+.social-btn:hover { transform: translateY(-2px); background: #3a3d25; }
+.social-btn i { font-size: 18px; }
+
+/* Love Story Cards */
+.story-card { background: #fff; border: 1px solid rgba(77,82,51,.2); padding: 1.5rem; border-radius: .5rem; text-align: center; }
+.story-icon { font-size: 2.5rem; color: var(--bs-primary); margin-bottom: .75rem; }
+.story-title { font-size: 1.25rem; font-weight: 700; color: var(--bs-primary); margin-bottom: .5rem; }
+.story-date { font-size: .875rem; color: #888; margin-bottom: .75rem; font-style: italic; }
+.story-text { font-size: .9375rem; color: #555; line-height: 1.6; }
+
+/* Lightbox */
+.lightbox { position: fixed; inset: 0; background: rgba(0,0,0,.95); z-index: 9999; display: flex; align-items: center; justify-content: center; padding: 1rem; }
+.lightbox img { max-width: 90%; max-height: 90%; object-fit: contain; }
+.lightbox-close { position: absolute; top: 1.5rem; right: 1.5rem; background: rgba(255,255,255,.2); border: none; color: #fff; width: 44px; height: 44px; border-radius: 50%; font-size: 1.5rem; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: background .2s ease; }
+.lightbox-close:hover { background: rgba(255,255,255,.3); }
+
+/* Music Toggle */
+.music-toggle { position: fixed; bottom: 90px; right: 1rem; width: 56px; height: 56px; border-radius: 50%; background: var(--bs-primary); color: var(--bs-text-light); border: none; font-size: 1.5rem; cursor: pointer; box-shadow: 0 4px 12px rgba(0,0,0,.25); display: flex; align-items: center; justify-content: center; z-index: 100; transition: transform .2s ease, background .2s ease; }
+.music-toggle:hover { transform: scale(1.05); background: #3a3d25; }
+.music-toggle.playing { animation: pulse 1.5s ease-in-out infinite; }
+@keyframes pulse { 0%,100% { transform: scale(1); } 50% { transform: scale(1.08); } }
+
+/* Wishlist styles */
+.wishitem { border-radius: .5rem; border: 1px solid rgba(77,82,51,.15); background: rgba(255,255,255,.5); padding: 1rem; margin-bottom: .75rem; }
+.wishitem .top { display: flex; justify-content: space-between; align-items: center; margin-bottom: .5rem; }
+.wishitem .name { font-weight: 700; color: var(--bs-primary); }
+.wishitem .time { font-size: .75rem; color: #999; }
+.wishitem .msg { color: #555; font-size: .875rem; line-height: 1.6; white-space: pre-wrap; }
+
+/* Button states */
+.btn-success { background: #28a745 !important; color: #fff !important; }
+.btn:hover { opacity: .9; }
+.btn:active { transform: scale(.98); }
+
+/* Container improvements */
+.container { max-width: 960px; margin: 0 auto; padding: 0 1rem; }
+
+/* Section spacing */
+section { padding: 2rem 0; }
+.mb-5 { margin-bottom: 1.5rem; }
+.mt-10 { margin-top: 2.5rem; }
+
+/* Improvements for card body */
+.card-body { padding: 1rem; }
+
+/* fs-8 helper */
+.fs-8 { font-size: .75rem; }
+
+/* Wishlist scrollbar */
+.wishlist { max-height: 400px; overflow-y: auto; padding-right: .5rem; }
+.wishlist::-webkit-scrollbar { width: 6px; }
+.wishlist::-webkit-scrollbar-track { background: rgba(77,82,51,.1); border-radius: 3px; }
+.wishlist::-webkit-scrollbar-thumb { background: var(--bs-primary); border-radius: 3px; }
+.wishlist::-webkit-scrollbar-thumb:hover { background: #3a3d25; }
